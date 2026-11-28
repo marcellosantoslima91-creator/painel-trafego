@@ -1,7 +1,7 @@
 # Reel — Corrigir um anúncio em 30 segundos
 
 - Formato: Reel 24 s, folha de caderno, caneta vermelha a riscar, cronómetro 0:30, carimbo "APROVADO", música house
-- Estado: aprovado (26/11) e agendado para 04/12 12:30 · Data: 04/12
+- Estado: aprovado e reagendado (28/11) para 21/12 12:30
 - Clínica fictícia "Clínica Sorriso+"
 
 ## Legenda
