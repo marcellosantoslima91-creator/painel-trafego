@@ -31,3 +31,4 @@
 | 2026-11-27 | Reel | Black Friday não é só para grandes lojas (CTA BLACK) | Publicado 12:31 (Claude, aprovado) | media 18080832158442694 |
 | 2026-11-28 | Imagem | Antes de desligar o anúncio: 3 perguntas (CTA ADS) | Publicado 09:01 (Claude, aprovado) | media 18236254246324047 |
 | 2026-11-28 | Reel | Não desligue o anúncio ao 1.º dia (CTA ADS) | Publicado 12:30 (Claude, aprovado) | media 18110771687219850 |
+- 29/11 09:01 · carrossel resumo da semana (2026-11-29-post-resumo-semana) · media 18487250173115241
