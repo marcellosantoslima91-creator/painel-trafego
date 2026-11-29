@@ -1,7 +1,7 @@
 # Post — post resumo semana
 
 - Formato: Carrossel 6 (tools/gerar_slides.py post.json .)
-- Estado: aprovado e agendado (Claude)
+- Estado: publicado (29/11 09:01, media 18487250173115241)
 - Data proposta: Dom 29/11 9:00
 
 ## Legenda
