@@ -1,7 +1,7 @@
 # Post — Feriados de dezembro: horário especial no Google
 
 - Formato: Carrossel 6 (pilar h — presença local no Google)
-- Estado: aprovado (23/11) e agendado pelo Claude
+- Estado: publicado (30/11 09:01, media 18153006433633682)
 - Data proposta: seg 30/11, 9:00 (antes do feriado de 1/12 em Portugal)
 
 ## Legenda
