@@ -35,3 +35,4 @@
 - 29/11 12:31 · Reel Google ou Meta (2026-11-29-reel-google-ou-meta) · media 18183386689431212
 - 30/11 09:01 · carrossel feriados no Google (2026-11-30-post-feriados-google) · media 18153006433633682
 - 03/12 12:3x · Reel red flags do gestor (2026-12-r-red-flags-gestor) · media 18082824263389492 (URL raw; jsDelivr falhou)
+- 05/12 12:31 · Reel perfil antes/depois (2026-12-r-perfil-antes-depois) · media 17925632403462047
