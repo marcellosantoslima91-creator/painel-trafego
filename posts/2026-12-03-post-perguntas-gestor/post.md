@@ -1,7 +1,7 @@
 # Post — 5 perguntas a fazer a um gestor de tráfego
 
 - Formato: Carrossel 7 (pilar f — perguntas dos donos de negócio)
-- Estado: aprovado e reagendado (28/11) para 09/12 9:00
+- Estado: publicado (09/12 09:00, media 18141001990629515)
 - Data proposta: qui 03/12, 9:00
 
 ## Legenda

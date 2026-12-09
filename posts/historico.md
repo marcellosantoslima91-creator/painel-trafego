@@ -37,3 +37,4 @@
 - 03/12 12:3x · Reel red flags do gestor (2026-12-r-red-flags-gestor) · media 18082824263389492 (URL raw; jsDelivr falhou)
 - 05/12 12:31 · Reel perfil antes/depois (2026-12-r-perfil-antes-depois) · media 17925632403462047
 - 07/12 12:30 · Reel POV impulsionar (2026-12-r-pov-impulsionar) · media 18126368161732085
+- 09/12 09:00 · carrossel 5 perguntas ao gestor (2026-12-03-post-perguntas-gestor) · media 18141001990629515
