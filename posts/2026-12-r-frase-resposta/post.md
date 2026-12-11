@@ -1,7 +1,7 @@
 # Reel — Frase: “O anúncio não falha. Falha a resposta à mensagem.”
 
 - Formato: Reel 13 s, minimalista (papel creme, serifa, palavra a palavra), música piano
-- Estado: aprovado e reagendado (28/11) para 11/12 12:30
+- Estado: publicado (11/12 12:30, media 18167203486550506)
 
 ## Legenda
 
