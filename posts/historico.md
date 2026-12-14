@@ -39,3 +39,4 @@
 - 07/12 12:30 · Reel POV impulsionar (2026-12-r-pov-impulsionar) · media 18126368161732085
 - 09/12 09:00 · carrossel 5 perguntas ao gestor (2026-12-03-post-perguntas-gestor) · media 18141001990629515
 - 11/12 12:30 · Reel frase resposta (2026-12-r-frase-resposta) · media 18167203486550506
+- 14/12 12:30 · Reel A ou B 1 (2026-12-05-reel-a-ou-b) · media 18105130319649627

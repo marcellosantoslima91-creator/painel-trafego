@@ -1,7 +1,7 @@
 # Reel — A ou B? Qual anúncio traz mais mensagens (série, parte 1)
 
 - Formato: Reel 18,5 s, estilo "quiz" (roxo/amarelo, raios, contagem 3-2-1), música funk
-- Estado: aprovado e reagendado (28/11) para 14/12 12:30
+- Estado: publicado (14/12 12:30, media 18105130319649627)
 - Data proposta: a definir com o Marcello (parte 2 com a resposta no dia seguinte)
 - Negócio fictício: "Doce Lar Pastelaria"
   - A: foto de estúdio + "os bolos mais bonitos da cidade" + botão "Saiba mais"
