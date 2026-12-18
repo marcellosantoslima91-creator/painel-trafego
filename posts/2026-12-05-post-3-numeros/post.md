@@ -1,7 +1,7 @@
 # Post — Os 3 números do anúncio que importam
 
 - Formato: Carrossel 6 (pilar g — números explicados de forma simples, valores ilustrativos)
-- Estado: aprovado e reagendado (28/11) para 18/12 9:00
+- Estado: publicado (18/12 09:00, media 17972667408234887)
 - Data proposta: sáb 05/12, 9:00
 
 ## Legenda
