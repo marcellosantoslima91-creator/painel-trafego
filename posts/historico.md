@@ -42,3 +42,4 @@
 - 14/12 12:30 · Reel A ou B 1 (2026-12-05-reel-a-ou-b) · media 18105130319649627
 - 15/12 12:30 · Reel A ou B resposta (2026-12-06-reel-a-ou-b-resposta) · media 18124567799318721
 - 18/12 09:00 · carrossel 3 números (2026-12-05-post-3-numeros) · media 17972667408234887
+- 21/12 12:30 — Reel corrigir anúncio em 30 segundos (18157554922528750)
