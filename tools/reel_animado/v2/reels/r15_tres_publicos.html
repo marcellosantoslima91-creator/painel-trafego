@@ -1,0 +1,119 @@
+<!doctype html><html><head><meta charset="utf-8">
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+html,body{width:1080px;height:1920px;overflow:hidden}
+body{background:#0E1A2B;font-family:Montserrat,sans-serif;color:#EAF2FF;position:relative}
+.abs{position:absolute}.scene{position:absolute;inset:0;opacity:0}
+#bg{position:absolute;left:0;top:0;width:1080px;height:1920px}
+.t{font-weight:800;font-size:84px;line-height:1.06;letter-spacing:-2px;text-shadow:0 4px 30px #0E1A2B}
+.c{color:#3DD6C6}.r{color:#FF5A5F}.y{color:#FFC94D}
+.sub{font-size:44px;font-weight:600;color:#B5C4DA;line-height:1.35}
+.lab{background:#FF5A5F;color:#fff;font-weight:800;font-size:46px;padding:14px 30px;border-radius:40px}
+.num{display:inline-flex;width:96px;height:96px;border-radius:50%;align-items:center;justify-content:center;font-weight:800;font-size:58px;color:#0E1A2B;margin-bottom:26px}
+.card{background:rgba(14,26,43,.94);border:4px solid #3DD6C6;border-radius:30px;padding:26px 34px;font-weight:800;font-size:48px;display:flex;gap:26px;align-items:center}
+.card .ic{font-size:60px;flex:none}
+.tip{background:rgba(14,26,43,.94);border:3px solid #3DD6C6;border-radius:28px;padding:24px 32px;font-weight:700;font-size:44px;display:flex;gap:24px;align-items:center}
+.n{width:72px;height:72px;border-radius:50%;background:#3DD6C6;color:#0E1A2B;display:flex;align-items:center;justify-content:center;font-weight:800;flex:none}
+.chip{display:inline-block;background:#FFC94D;color:#0E1A2B;font-weight:800;font-size:42px;padding:14px 28px;border-radius:40px;margin:0 10px 16px 0}
+.foot{position:absolute;left:90px;right:90px;bottom:230px;display:flex;justify-content:space-between;font-size:30px;color:#7F93B0;font-weight:600}
+.foot b{color:#EAF2FF}
+</style></head><body>
+<svg id="bg" viewBox="0 0 1080 1920">
+  <defs><pattern id="gr" width="60" height="60" patternUnits="userSpaceOnUse"><path d="M60 0H0V60" fill="none" stroke="#16263D" stroke-width="2"/></pattern>
+  <radialGradient id="rg"><stop offset="0" stop-color="#3DD6C6" stop-opacity=".28"/><stop offset="1" stop-color="#3DD6C6" stop-opacity=".05"/></radialGradient></defs>
+  <rect width="1080" height="1920" fill="url(#gr)"/>
+  <circle id="circ" cx="540" cy="980" r="0" fill="url(#rg)" stroke="#3DD6C6" stroke-width="6" stroke-dasharray="20 14"/>
+  <g id="shop" transform="translate(540 980)" opacity="0"><rect x="-46" y="-40" width="92" height="74" rx="10" fill="#3DD6C6"/><path d="M-58 -40 L0 -86 L58 -40Z" fill="#3DD6C6"/><rect x="-14" y="2" width="28" height="32" fill="#0E1A2B"/></g>
+  <g id="dots"></g>
+</svg>
+
+<div class="scene" id="s1">
+  <div class="abs t" style="left:90px;right:90px;top:250px" id="s1t">O seu anúncio fala<br>com <span class="r">toda a gente</span>?</div>
+  <div class="abs lab" style="left:90px;top:560px" id="s1l">Público: “Portugal inteiro”</div>
+  <div class="abs sub" style="left:90px;right:90px;top:1390px" id="s1b">Então gasta com quem<br>nunca vai entrar na loja.</div>
+</div>
+<div class="scene" id="s2">
+  <div class="abs t" style="left:90px;right:90px;top:250px" id="s2t">Teste <span class="c">3 públicos</span>.<br>Um de cada vez.</div>
+  <div class="abs" style="left:90px;right:90px;top:820px;display:flex;flex-direction:column;gap:26px">
+    <div class="card" id="c1"><span class="ic">📍</span>Quem vive perto</div>
+    <div class="card" id="c2" style="border-color:#FF5A5F"><span class="ic">💬</span>Quem já o conhece</div>
+    <div class="card" id="c3" style="border-color:#FFC94D"><span class="ic">☕</span>Quem gosta do que vende</div>
+  </div>
+</div>
+<div class="scene" id="s3">
+  <div class="abs" style="left:90px;right:90px;top:220px" id="s3t"><div class="num" style="background:#3DD6C6">1</div><div class="t">Quem vive<br><span class="c">perto</span></div></div>
+  <div class="abs sub" style="left:90px;right:90px;top:1390px" id="s3b">Raio de <b style="color:#3DD6C6">3 a 5 km</b><br>à volta do negócio.</div>
+</div>
+<div class="scene" id="s4">
+  <div class="abs" style="left:90px;right:90px;top:220px" id="s4t"><div class="num" style="background:#FF5A5F">2</div><div class="t">Quem já<br><span class="r">o conhece</span></div></div>
+  <div class="abs sub" style="left:90px;right:90px;top:1390px" id="s4b">Seguidores, quem lhe enviou<br>mensagem ou viu os seus vídeos.</div>
+</div>
+<div class="scene" id="s5">
+  <div class="abs" style="left:90px;right:90px;top:220px" id="s5t"><div class="num" style="background:#FFC94D">3</div><div class="t">Quem gosta<br><span class="y">do que vende</span></div></div>
+  <div class="abs" style="left:90px;right:90px;top:1370px" id="s5b">
+    <div class="sub" style="margin-bottom:18px">Ex.: um café escolhe interesses como</div>
+    <span class="chip" id="ch1">Café</span><span class="chip" id="ch2">Pastelaria</span><span class="chip" id="ch3">Pequeno-almoço</span>
+  </div>
+</div>
+<div class="scene" id="s6">
+  <div class="abs t" style="left:90px;right:90px;top:250px;font-size:78px" id="s6t">Como testar<br><span class="c">sem desperdiçar</span></div>
+  <div class="abs" style="left:70px;right:70px;top:820px;display:flex;flex-direction:column;gap:22px">
+    <div class="tip" id="p1"><div class="n">1</div>Mesmo anúncio nos 3 públicos</div>
+    <div class="tip" id="p2"><div class="n">2</div>Orçamento pequeno, 3 a 4 dias</div>
+    <div class="tip" id="p3"><div class="n">3</div>Fique com o que der mensagens mais baratas</div>
+  </div>
+</div>
+<div class="scene" id="s7">
+  <div class="abs t" style="left:90px;right:90px;top:250px" id="s7t">Público certo =<br><span class="c">dinheiro bem gasto</span>.</div>
+  <div class="abs" style="left:230px;right:230px;top:720px;background:#fff;color:#0E1A2B;border-radius:34px;padding:34px;text-align:center;font-weight:800;font-size:56px;box-shadow:0 20px 60px rgba(0,0,0,.4)" id="bub">Comente<br><span style="color:#FF5A5F;font-size:96px">PÚBLICO</span></div>
+  <div class="abs sub" style="left:90px;right:90px;top:1180px;text-align:center" id="s7b">e digo-lhe por qual começar<br>no seu negócio 🎯</div>
+</div>
+<div class="scene" id="cover" style="display:none">
+  <div class="abs" style="left:0;right:0;top:0;height:820px;background:linear-gradient(#0E1A2B 75%,rgba(14,26,43,0))"></div>
+  <div class="abs t" style="left:90px;right:90px;top:230px;font-size:112px">Os <span class="c">3 públicos</span><br>que todo o<br>negócio local<br>deve testar</div>
+  <div class="abs lab" style="left:90px;top:1420px;font-size:54px;background:#3DD6C6;color:#0E1A2B">📍 💬 ☕</div>
+</div>
+<div class="foot"><b>KMD Mídias Digitais</b><span>@kmdmidias</span></div>
+<script src="../base.js"></script>
+<script>
+window.D=25; window.S=[[0,3.6],[3.6,7.4],[7.4,11],[11,14.6],[14.6,18.4],[18.4,22],[22,25]]; window.STYLE="pulse";
+const NS='http://www.w3.org/2000/svg'; const dots=[]; let seed=11; const rnd=()=>{seed=(seed*16807)%2147483647;return seed/2147483647;};
+for(let i=0;i<96;i++){ const x=80+rnd()*920, y=660+rnd()*640; const near=Math.hypot(x-540,(y-980)/1.05)<230;
+  const c=document.createElementNS(NS,'circle'); c.setAttribute('cx',x); c.setAttribute('cy',y); c.setAttribute('r',14); $('dots').appendChild(c);
+  dots.push({c,x,y,near,known:rnd()<.17,inter:rnd()<.2,d:rnd(),ph:rnd()*6.28}); }
+window.SFX=mkSFX(window.S,[
+ [0,0.2,"pop",0.35,480],[0,1.0,"buzz",0.2],[0,2.0,"tick",0.12],
+ [1,0.9,"pop",0.4,520],[1,1.4,"pop",0.4,620],[1,1.9,"pop",0.4,720],
+ [2,0.5,"whoosh",0.3,0.8],[2,1.2,"ding",0.3,1318],[2,1.4,"ding",0.25,1568],
+ [3,0.9,"notif",0.3],[3,1.5,"pop",0.3,700],
+ [4,1.6,"pop",0.35,600],[4,2.0,"pop",0.35,700],[4,2.4,"pop",0.35,800],
+ [5,0.9,"click",0.4],[5,1.5,"click",0.4],[5,2.1,"cash",0.3],
+ [6,0.5,"pop",0.45,520],[6,0.55,"ding",0.3,1760],[6,1.5,"notif",0.3]],'swipe');
+function setTime(t){
+  const S=window.S; scenes(t,S,'rise');
+  const l2=L(t,S,2), l3=L(t,S,3), l4=L(t,S,4);
+  const inS=k=>t>=S[k][0]-0.25&&t<S[k][1]+0.01;
+  // raio
+  let R=0; if(t>=S[2][0]-0.25&&t<S[3][0]) R=eOut(p(l2,0.3,0.8))*250; else if(t>=S[3][0]) R=Math.max(0,250-eIn(p(l3,0,0.4))*250);
+  $('circ').setAttribute('r',R); $('circ').setAttribute('stroke-dashoffset',-t*40);
+  $('shop').setAttribute('opacity', (t>=S[2][0]-0.25&&t<S[3][0]+0.2)? eOut(p(l2,0.2,0.4)) : 0);
+  dots.forEach(o=>{
+    let op=eOut(p(t,0.1+o.d*0.9,0.3)), col='#EAF2FF', r=14;
+    const jx=Math.sin(t*1.6+o.ph)*6, jy=Math.cos(t*1.3+o.ph)*6;
+    if(t>=S[1][0]-0.25){ op*=0.35; }
+    if(inS(2)){ if(o.near){ const k=p(l2,1.0+o.d*0.5,0.25); if(k>0){col='#3DD6C6'; op=1; r=14+6*eBack(k);} } else op=0.18; }
+    if(inS(3)){ if(o.known){ const k=p(l3,0.8+o.d*0.6,0.25); if(k>0){col='#FF5A5F'; op=1; r=14+6*eBack(k);} } else op=0.18; }
+    if(inS(4)){ if(o.inter){ const k=p(l4,0.8+o.d*0.6,0.25); if(k>0){col='#FFC94D'; op=1; r=14+6*eBack(k);} } else op=0.18; }
+    if(t>=S[5][0]-0.25){ op=0.12; }
+    o.c.setAttribute('cx',o.x+jx); o.c.setAttribute('cy',o.y+jy); o.c.setAttribute('r',r); o.c.setAttribute('fill',col); o.c.setAttribute('opacity',op); });
+  let l=L(t,S,0); rise('s1t',l,0.1); pop('s1l',l,1.0,.4); rise('s1b',l,2.0);
+  l=L(t,S,1); rise('s2t',l,0.1); slide('c1',l,0.9,.35,-500); slide('c2',l,1.4,.35,-500); slide('c3',l,1.9,.35,-500);
+  rise('s3t',l2,0.1); rise('s3b',l2,1.6);
+  rise('s4t',l3,0.1); rise('s4b',l3,1.6);
+  rise('s5t',l4,0.1); rise('s5b',l4,1.0); pop('ch1',l4,1.6,.35); pop('ch2',l4,2.0,.35); pop('ch3',l4,2.4,.35);
+  l=L(t,S,5); rise('s6t',l,0.1); slide('p1',l,0.9,.35,-400); slide('p2',l,1.5,.35,-400); slide('p3',l,2.1,.35,-400);
+  l=L(t,S,6); rise('s7t',l,0.1); pop('bub',l,0.5,.5); rise('s7b',l,1.3);
+}
+function showCover(){ setTime(1.5); document.querySelectorAll('.scene').forEach(e=>e.style.opacity=0); $('cover').style.display='block'; $('cover').style.opacity=1; }
+setTime(0);
+</script></body></html>
