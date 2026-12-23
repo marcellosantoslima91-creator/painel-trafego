@@ -43,3 +43,4 @@
 - 15/12 12:30 · Reel A ou B resposta (2026-12-06-reel-a-ou-b-resposta) · media 18124567799318721
 - 18/12 09:00 · carrossel 3 números (2026-12-05-post-3-numeros) · media 17972667408234887
 - 21/12 12:30 · Reel corrigir anúncio (2026-12-r-corrigir-anuncio) · media 18157554922528750
+- 23/12 11:52 · carrossel texto do anúncio em 3 linhas (2026-12-01-post-texto-anuncio-3-linhas) · media 17919822159577295

@@ -1,7 +1,7 @@
 # Post — O texto do anúncio em 3 linhas
 
 - Formato: Carrossel 6 (pilar b — dicas práticas)
-- Estado: aprovado e reagendado (28/11) para 23/12 9:00
+- Estado: publicado 23/12 11:52 (media 17919822159577295)
 - Data proposta: ter 01/12, 9:00
 
 ## Legenda
