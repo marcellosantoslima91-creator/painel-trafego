@@ -2,7 +2,7 @@
 
 - Formato: Reel 25 s, motion graphics (fundo azul-escuro, "pessoas" em pontos que acendem por público), música "pulse"
 - Fonte: tools/reel_animado/v2/reels/r15_tres_publicos.html
-- Estado: rascunho para aprovação (21/12)
+- Estado: publicado 24/12 10:36 (media 18086618264345741)
 
 ## Legenda
 
