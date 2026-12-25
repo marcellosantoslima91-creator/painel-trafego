@@ -3,7 +3,7 @@
 # Corta margens (tira marcas de água), passa a 1080x1920, desfoca, aplica o véu escuro ao centro e repete o vídeo até à duração pedida.
 set -e
 SRC=$1; DUR=$2; OUT=$3; DIR=$(cd "$(dirname "$0")" && pwd); TMP=$(mktemp -d)
-read W H < <(ffprobe -v error -select_streams v:0 -show_entries stream=width,height -of csv=p=0:s=' ' "$SRC")
+read W H < <(ffprobe -v error -select_streams v:0 -show_entries stream=width,height -of csv=p=0 "$SRC" | tr ',' ' ')
 CH=$(python3 -c "print(int($H*0.86)//2*2)"); CW=$(python3 -c "print(int($CH*9/16)//2*2)")
 ffmpeg -y -loglevel error -i "$SRC" -loop 1 -i "$DIR/veil.png" -an -filter_complex \
  "[0:v]crop=$CW:$CH:(iw-$CW)/2:(ih-$CH)/2,scale=1080:1920:flags=lanczos,gblur=sigma=30,eq=brightness=0.02:saturation=1.2,fps=30[b];[b][1:v]overlay=shortest=1,format=yuv420p" \
