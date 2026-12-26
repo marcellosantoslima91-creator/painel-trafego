@@ -1,7 +1,7 @@
 # Post — Preciso de um site para fazer anúncios?
 
 - Formato: Carrossel 6 (pilar f — perguntas dos donos de negócio)
-- Estado: aprovado e reagendado (28/11) para 26/12 9:00
+- Estado: publicado 26/12 09:00 (media 18057280460819202)
 - Data proposta: dom 06/12, 9:00
 
 ## Legenda
