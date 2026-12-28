@@ -46,3 +46,4 @@
 - 23/12 11:52 · carrossel texto do anúncio em 3 linhas (2026-12-01-post-texto-anuncio-3-linhas) · media 17919822159577295
 - 24/12 10:36 · Reel 3 públicos (2026-12-r-tres-publicos) · media 18086618264345741
 - 26/12 09:00 · carrossel anúncios sem site (2026-12-06-post-anuncio-sem-site) · media 18057280460819202
+- 28/12 09:00 · post teste 5 segundos (2026-12-02-post-teste-5-segundos) · media 17906684712610250

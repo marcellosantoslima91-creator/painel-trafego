@@ -1,7 +1,7 @@
 # Post — O teste dos 5 segundos do perfil
 
 - Formato: Imagem única (pilar e — checklist)
-- Estado: aprovado e reagendado (28/11) para 28/12 9:00
+- Estado: publicado 28/12 09:00 (media 17906684712610250)
 - Data proposta: qua 02/12, 9:00
 
 ## Legenda
