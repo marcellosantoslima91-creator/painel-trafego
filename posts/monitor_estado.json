@@ -140,12 +140,16 @@
       "alcance_baixo_6h"
     ],
     "17927234868528874": [
-      "seguidor"
+      "seguidor",
+      "visita_perfil"
     ],
     "17906684712610250": [
       "alcance_baixo_6h"
+    ],
+    "18176106487473705": [
+      "alcance_baixo_6h"
     ]
   },
-  "seguidores_ultimo": 600,
+  "seguidores_ultimo": 594,
   "resumo_enviado": "2026-12-29"
 }
