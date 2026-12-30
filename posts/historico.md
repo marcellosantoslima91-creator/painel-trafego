@@ -48,3 +48,4 @@
 - 26/12 09:00 · carrossel anúncios sem site (2026-12-06-post-anuncio-sem-site) · media 18057280460819202
 - 28/12 09:00 · post teste 5 segundos (2026-12-02-post-teste-5-segundos) · media 17906684712610250
 - 30/12 09:00 · carrossel 1.ª semana de uma campanha (2026-12-04-post-primeira-semana) · media 18176106487473705
+- 30/12 19:01 · Reel Recap KMD 2026 (2026-12-recap-kmd) · media 18357244870282705

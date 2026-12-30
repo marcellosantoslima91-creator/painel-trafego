@@ -1,7 +1,7 @@
 # Reel — KMD 2026 RECAP
 
 - Formato: Reel 29 s (recap_kmd_2026.mp4), música original
-- Estado: aprovado (28/12) e agendado para 30/12 19:00
+- Estado: publicado 30/12 19:01 (media 18357244870282705)
 
 ## Legenda
 2026 em 29 segundos 🎬
