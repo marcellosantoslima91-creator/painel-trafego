@@ -1,7 +1,7 @@
 # Post — O que acontece na 1.ª semana de uma campanha
 
 - Formato: Carrossel 7 (pilar d — bastidores/método KMD)
-- Estado: aprovado e reagendado (28/11) para 30/12 9:00
+- Estado: publicado 30/12 09:00 (media 18176106487473705)
 - Data proposta: sex 04/12, 9:00
 
 ## Legenda
