@@ -1,7 +1,7 @@
 # Reel — Feliz Ano Novo KMD
 
 - Formato: Reel 26 s (feliz_ano_novo_kmd_v2.mp4), fogos + áudio de fim de ano original
-- Estado: aprovado (28/12) e agendado para 31/12 17:30
+- Estado: publicado 31/12 17:31 (media 17983095014932509)
 
 ## Legenda
 Feliz Ano Novo! 🎆🥂
